@@ -1,0 +1,8 @@
+services:
+  scanner:
+    build: .
+    container_name: url_scanner_report
+    env_file:
+      - .env
+    volumes:
+      - ./:/app
